@@ -1,0 +1,261 @@
+// ============================================
+// 5 variables Saas en el código
+// ============================================
+
+$color-primario:#f9f9f9;      
+$color-secundario: #e74c3c; 
+$gradiente-primario:linear-gradient(180deg, #153459, #a6c1d2);    
+$color-fondo: #f9f9f9;        
+$fuente-principal: 'Segoe UI', sans-serif; 
+$espaciado-base: 2rem;   
+ 
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: $fuente-principal;   
+    background-color: $color-fondo;  
+    color: $color-primario;          
+}
+
+
+// ============================================
+// Anidacion de selectores
+// ============================================
+
+.header {
+    background-color:$color-primario; 
+    padding: 1rem $espaciado-base;       
+    position: sticky;
+    top: 0;
+        
+    &__nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+   
+    &__logo {
+        color:$color-secundario;
+        font-size:1.5rem;
+        font-weight: bold;
+    }
+
+    
+    &__menu {
+        list-style: none;
+        display: flex;
+        gap: 1.5rem;
+
+        
+        li {
+            a {
+                color: white;
+                text-decoration: none;
+                font-size: 0.95rem;
+
+                &:hover {
+                    color: $color-secundario;   
+                }
+            }
+        }
+    }
+}
+
+
+// ============================================
+// 2 casos de interpolación
+// ============================================
+
+$seccion: "hero"; 
+
+.hero {
+    background-color:$gradiente-primario;   
+    color: white;
+    padding: 3rem $espaciado-base;       
+    text-align: center;
+
+    
+    &__contenido {
+        max-width: 700px;
+        margin: 0 auto;
+    }
+
+   
+    &__titulo {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+
+       
+        &::before {
+            content: "#{$seccion} — ";   
+            font-size: 0.8rem;
+            opacity: 0.5;
+            display: block;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+
+        span {
+            color: $color-secundario;   
+        }
+    }
+
+  
+    &__texto {
+        font-size: 1.1rem;
+        margin-bottom: 2rem;
+        opacity: 0.85;
+    }
+}
+.seccion {
+
+    &__titulo {
+        font-size: 1.8rem;
+        color: $color-primario;       
+        margin-bottom: 1rem;
+        text-align: center;
+
+        &::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background-color: $color-secundario;   
+            margin: 0.5rem auto 0;
+        }
+    }
+
+    &__texto {
+        text-align: center;
+        max-width: 600px;
+        margin: 0 auto;
+        line-height: 1.7;
+    }
+}
+.sobre-mi {
+    padding: $espaciado-base;   
+    background-color: white;
+}
+
+$prefijo: "habilidad";  
+
+.habilidades {
+    padding: $espaciado-base;   
+    background-color: $color-fondo;   
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+        max-width: 600px;
+        margin: 1.5rem auto 0;
+    }
+}
+
+// INTERPOLACIÓN #2: construyendo el nombre de clase dinámicamente
+.#{$prefijo}__card {
+    background-color: $color-primario;  
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 0.95rem;
+
+    &:hover {
+        background-color: $color-secundario;   
+        cursor: pointer;
+    }
+}
+.proyectos {
+    padding: $espaciado-base;    // Variable 5
+    background-color: white;
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+        max-width: 900px;
+        margin: 1.5rem auto 0;
+    }
+}
+
+.proyecto__card {
+    border: 2px solid $color-primario;   // Variable 1
+    border-radius: 8px;
+    padding: 1.5rem;
+    text-align: center;
+
+    h3 {
+        color: $color-primario;          // Variable 1
+        margin-bottom: 0.5rem;
+    }
+
+    p {
+        font-size: 0.9rem;
+        margin-bottom: 1rem;
+        line-height: 1.5;
+    }
+
+    &:hover {
+        background-color: $color-primario;   // Variable 1
+        color: white;
+
+        h3 {
+            color: $color-secundario;   // Variable 2
+        }
+    }
+}
+
+
+// ============================================
+// BOTÓN
+// ============================================
+
+.btn {
+    display: inline-block;
+    background-color: $color-secundario;   // Variable 2
+    color: white;
+    padding: 0.7rem 1.5rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+
+    &:hover {
+        background-color: $color-primario;   // Variable 1
+    }
+}
+
+
+// ============================================
+// CONTACTO
+// ============================================
+
+.contacto {
+    padding: $espaciado-base;         // Variable 5
+    background-color: $color-fondo;  // Variable 3
+    text-align: center;
+
+    .seccion__texto {
+        margin-bottom: 1.5rem;
+    }
+}
+
+
+// ============================================
+// FOOTER
+// ============================================
+
+.footer {
+    background-color: $color-primario;   // Variable 1
+    color: white;
+    text-align: center;
+    padding: 1.5rem $espaciado-base;     // Variable 5
+}

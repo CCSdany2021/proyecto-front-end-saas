@@ -1,0 +1,192 @@
+@charset "UTF-8";
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f9f9f9;
+  color: #153459;
+}
+
+.header {
+  background-color: #153459;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+}
+.header__nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header__logo {
+  color: #e74c3c;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+.header__menu {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+.header__menu li a {
+  color: white;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+.header__menu li a:hover {
+  color: #e74c3c;
+}
+
+.hero {
+  background-color: linear-gradient(180deg, #153459, #a6c1d2);
+  color: white;
+  padding: 3rem 2rem;
+  text-align: center;
+}
+.hero__contenido {
+  max-width: 700px;
+  margin: 0 auto;
+}
+.hero__titulo {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+.hero__titulo::before {
+  content: "hero — ";
+  font-size: 0.8rem;
+  opacity: 0.5;
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+.hero__titulo span {
+  color: #e74c3c;
+}
+.hero__texto {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  opacity: 0.85;
+}
+
+.seccion__titulo {
+  font-size: 1.8rem;
+  color: #153459;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+.seccion__titulo::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 3px;
+  background-color: #e74c3c;
+  margin: 0.5rem auto 0;
+}
+.seccion__texto {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.sobre-mi {
+  padding: 2rem;
+  background-color: white;
+}
+
+.habilidades {
+  padding: 2rem;
+  background-color: #f9f9f9;
+}
+.habilidades__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  max-width: 600px;
+  margin: 1.5rem auto 0;
+}
+
+.habilidad__card {
+  background-color: #153459;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+.habilidad__card:hover {
+  background-color: #e74c3c;
+  cursor: pointer;
+}
+
+.proyectos {
+  padding: 2rem;
+  background-color: white;
+}
+.proyectos__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  max-width: 900px;
+  margin: 1.5rem auto 0;
+}
+
+.proyecto__card {
+  border: 2px solid #153459;
+  border-radius: 8px;
+  padding: 1.5rem;
+  text-align: center;
+}
+.proyecto__card h3 {
+  color: #153459;
+  margin-bottom: 0.5rem;
+}
+.proyecto__card p {
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+.proyecto__card:hover {
+  background-color: #153459;
+  color: white;
+}
+.proyecto__card:hover h3 {
+  color: #e74c3c;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #e74c3c;
+  color: white;
+  padding: 0.7rem 1.5rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+.btn:hover {
+  background-color: #153459;
+}
+
+.contacto {
+  padding: 2rem;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+.contacto .seccion__texto {
+  margin-bottom: 1.5rem;
+}
+
+.footer {
+  background-color: #153459;
+  color: white;
+  text-align: center;
+  padding: 1.5rem 2rem;
+}
+
+/*# sourceMappingURL=styles.css.map */
