@@ -1,0 +1,163 @@
+$color-primario: #153459;
+$color-secundario: #e74c3c;
+$gradiente-primario: linear-gradient(180deg, #153459, #a6c1d2);
+$color-fondo: #f9f9f9;
+
+.hero {
+  background: $gradiente-primario;
+  color: white;
+  padding: 4rem 2rem;
+  text-align: center;
+
+  &__contenido {
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  &__titulo {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+
+    span {
+      color: $color-secundario;
+    }
+  }
+
+  &__texto {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+    line-height: 1.6;
+  }
+}
+
+.seccion {
+  &__titulo {
+    font-size: 1.8rem;
+    color: $color-primario;
+    margin-bottom: 1rem;
+    text-align: center;
+    font-weight: 600;
+
+    &::after {
+      content: '';
+      display: block;
+      width: 50px;
+      height: 3px;
+      background-color: $color-secundario;
+      margin: 0.5rem auto 0;
+    }
+  }
+
+  &__texto {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.8;
+    color: #555;
+  }
+}
+
+.sobre-mi {
+  padding: 3rem 2rem;
+  background-color: white;
+}
+
+.habilidades {
+  padding: 3rem 2rem;
+  background-color: $color-fondo;
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+    max-width: 700px;
+    margin: 2rem auto 0;
+  }
+}
+
+.habilidad__card {
+  background-color: $color-primario;
+  color: white;
+  padding: 1.2rem 1rem;
+  text-align: center;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background-color: $color-secundario;
+    cursor: pointer;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  }
+}
+
+.proyectos {
+  padding: 3rem 2rem;
+  background-color: white;
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    max-width: 1000px;
+    margin: 2rem auto 0;
+  }
+}
+
+.proyecto__card {
+  border: 2px solid $color-primario;
+  border-radius: 8px;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  transition: all 0.3s ease;
+
+  h3 {
+    color: $color-primario;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+  }
+
+  p {
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.5;
+    color: #666;
+  }
+
+  &:hover {
+    background-color: $color-primario;
+    color: white;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(21, 52, 89, 0.2);
+
+    h3 {
+      color: $color-secundario;
+    }
+
+    p {
+      color: white;
+    }
+  }
+}
+
+.btn {
+  display: inline-block;
+  background-color: $color-secundario;
+  color: white;
+  padding: 0.8rem 1.8rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+
+  &:hover {
+    background-color: $color-primario;
+    transform: scale(1.05);
+  }
+}

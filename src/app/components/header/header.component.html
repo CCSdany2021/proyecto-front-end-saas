@@ -1,0 +1,10 @@
+<header class="header">
+    <nav class="header__nav">
+      <p class="header__logo">{{ logo }}</p>
+      <ul class="header__menu">
+        <li *ngFor="let item of menuItems">
+          <a [routerLink]="item.route">{{ item.label }}</a>
+        </li>
+      </ul>
+    </nav>
+  </header>

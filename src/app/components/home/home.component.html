@@ -1,0 +1,38 @@
+<!-- HERO -->
+<section class="hero">
+  <div class="hero__contenido">
+    <h1 class="hero__titulo">
+      <span>{{ heroBienvenida }}</span>
+    </h1>
+    <p class="hero__texto">{{ heroTexto }}</p>
+    <a href="#proyectos" class="btn">Ver proyectos</a>
+  </div>
+</section>
+
+<!-- SOBRE MÍ -->
+<section class="sobre-mi" id="sobre-mi">
+  <h2 class="seccion__titulo">Sobre mí</h2>
+  <p class="seccion__texto">{{ sobreMiTexto }}</p>
+</section>
+
+<!-- HABILIDADES -->
+<section class="habilidades" id="habilidades">
+  <h2 class="seccion__titulo">Habilidades</h2>
+  <div class="habilidades__grid">
+    <div class="habilidad__card" *ngFor="let habilidad of habilidades">
+      {{ habilidad.nombre }}
+    </div>
+  </div>
+</section>
+
+<!-- PROYECTOS -->
+<section class="proyectos" id="proyectos">
+  <h2 class="seccion__titulo">Proyectos</h2>
+  <div class="proyectos__grid">
+    <div class="proyecto__card" *ngFor="let proyecto of proyectos">
+      <h3>{{ proyecto.titulo }}</h3>
+      <p>{{ proyecto.descripcion }}</p>
+      <a href="#" class="btn">Ver más</a>
+    </div>
+  </div>
+</section>
